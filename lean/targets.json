@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-082041-C88A-BinomialLiftingLemmaForMatricesModuloPrimePowers",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Let $p$ be a prime, $r\\ge1$, $T\\ge1$, and let $A$ be an endomorphism of a finite free $\\mathbb Z/p^r\\mathbb Z$-module (equivalently a square matrix over $\\mathbb Z/p^r$). If $A(A^T-I)$ is divisible by $p$, i.e. equals $p$ times some endomorphism, then $A^r\\bigl(A^{Tp^{r-1}}-I\\bigr)=0$.",
+          "title": "Binomial lifting lemma for matrices modulo prime powers",
+          "value": "A relation valid modulo a prime (a period after one step) is needed modulo a power of that prime. This lemma lifts it and costs only as many extra steps as the exponent of that power, which is what gives the explicit onset in the main theorem.\n\nWrite the power of the matrix given by the period as the identity plus a correction matrix whose product with the matrix is the prime times another matrix. Expand the identity plus the correction, raised to the power of the prime with exponent one less than that of the modulus, by the binomial theorem after multiplying by the power of the matrix whose order is the exponent of the modulus. Use the lower bound on the valuation at the prime of each binomial coefficient, namely the exponent of the modulus minus one minus the valuation of the index of the term, to show each term is divisible by the modulus and so vanishes. The case where the exponent of the modulus is one is the hypothesis itself."
+        },
+        "zh": {
+          "statement": "设 $p$ 为素数，$r\\ge1$，$T\\ge1$，$A$ 为有限自由 $\\mathbb Z/p^r\\mathbb Z$-模的自同态（等价于 $\\mathbb Z/p^r$ 上的方阵）。若 $A(A^T-I)$ 可被 $p$ 整除，即等于 $p$ 乘某个自同态，则 $A^r\\bigl(A^{Tp^{r-1}}-I\\bigr)=0$。",
+          "title": "素数幂模下矩阵的二项式提升引理",
+          "value": "模一个素数成立的关系（一步后即为周期）需要在模该素数的幂下使用。该引理将其提升，仅多付出与该幂的指数相同数目的步数，这正是主定理中显式起始点的来源。\n\n把矩阵以周期为次数的幂写成单位矩阵加一个修正矩阵，其中原矩阵与修正矩阵的乘积等于该素数乘以另一个矩阵。先乘以该矩阵的模数指数次幂，再按二项式定理展开单位矩阵加修正矩阵的幂，其幂次是该素数的方幂，方幂的指数比模数指数小一。利用每个二项式系数在该素数处赋值的下界，即模数指数减一再减去该项指标的赋值，说明每一项都被模数整除从而为零。模数指数为一的情形即为假设本身。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "Manuscript lines 97–102",
+        "path": "README.md",
+        "prior_credit": "Ma and Zhang (this note). It replaces the idempotent lifting used in Su's proof.",
+        "revision": "fb1b64cc18ba07044e6c39f2a74eff608add71ca",
+        "sha256": "881a62582dafcfb441b65011c23318b466cf6a9a882a6471309ceea6dae73ba1"
+      },
+      "state": "preparing",
+      "target_digest": "3484885abef278ec04679a74e5f1ed64eb8e82dad73f7d002438e02c298fae5c"
+    }
+  }
 }
