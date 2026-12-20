@@ -24,6 +24,30 @@
           "value": "模一个素数成立的关系（一步后即为周期）需要在模该素数的幂下使用。该引理将其提升，仅多付出与该幂的指数相同数目的步数，这正是主定理中显式起始点的来源。\n\n把矩阵以周期为次数的幂写成单位矩阵加一个修正矩阵，其中原矩阵与修正矩阵的乘积等于该素数乘以另一个矩阵。先乘以该矩阵的模数指数次幂，再按二项式定理展开单位矩阵加修正矩阵的幂，其幂次是该素数的方幂，方幂的指数比模数指数小一。利用每个二项式系数在该素数处赋值的下界，即模数指数减一再减去该项指标的赋值，说明每一项都被模数整除从而为零。模数指数为一的情形即为假设本身。"
         }
       },
+      "review": {
+        "boundary_cases": "$r=1$ included (then $A(A^T-I)=0$). Rank 0 trivially included.",
+        "correspondence": {
+          "conclusion": "$A^r(A^{Tp^{r-1}}-I)=0$.",
+          "correspondence": "A finite free ℤ/p^r-module endomorphism is faithfully encoded, after choosing a basis, by a k×k matrix over `ZMod (p^r)` with k arbitrary; 'divisible by p' is `∃ B, A * (A ^ T - 1) = (p : ZMod (p ^ r)) • B`. Hypotheses p prime, r≥1, T≥1 match the source, `r - 1` is not truncated because r≥1, and the conclusion `A ^ r * (A ^ (T * p ^ (r - 1)) - 1) = 0` is exactly Lemma 1.",
+          "definitions": "None beyond standard: an endomorphism of a finite free $\\mathbb Z/p^r$-module; \"divisible by $p$\" means equal to $p$ times some endomorphism.",
+          "hypotheses": "$p$ prime, $r\\ge1$, $T\\ge1$, $A(A^T-I)\\in p\\,\\mathrm{End}$.",
+          "reviewer": "site-review-vyRZYeGI8fCfpoVLEWTpe-1BMmCcac0IWJcKYU7_RRc",
+          "scope": "Original curated target direct-f652720cdc43a0e0e0791f11 / written-result only. Source classification and authors retained. No formal proof or new authorship is asserted.",
+          "source_statement": "Let $p$ be a prime, $r\\ge1$, $T\\ge1$, and let $A$ be an endomorphism of a finite free $\\mathbb Z/p^r\\mathbb Z$-module (equivalently a square matrix over $\\mathbb Z/p^r$). If $A(A^T-I)$ is divisible by $p$, i.e. equals $p$ times some endomorphism, then $A^r\\bigl(A^{Tp^{r-1}}-I\\bigr)=0$."
+        },
+        "dependencies": "Binomial theorem; $v_p\\binom{M}{j}\\ge r-1-v_p(j)$ for $M=p^{r-1}$.",
+        "domains": "$p$ prime, $r\\ge1$, $T\\ge1$ natural numbers; module rank $k\\in\\mathbb N$; $A$ a $k\\times k$ matrix over $\\mathbb Z/p^r$.",
+        "evidence": {
+          "audit_sha256": "e3b16b91693e90b1d42fcd511fe3dfccf602ad2f527385bfc7234744bf045d90",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b3844211673d54e6c03e6d471861c2fae9be5b603387f44a3eed215dc8f18f7d"
+        },
+        "nonvacuity": "Applied in the source to the matrix of $D$ on $R=(\\mathbb Z/p^r)[s]/(s^{p^r})$ with $T=(p-1)^2p^{r-1}$; also e.g. $A=I$ satisfies the hypothesis.",
+        "preparer": "site-publication-fb1b64cc18ba07044e6c39f2a74eff608add71ca",
+        "reviewer": "site-review-vyRZYeGI8fCfpoVLEWTpe-1BMmCcac0IWJcKYU7_RRc",
+        "source_sha256": "881a62582dafcfb441b65011c23318b466cf6a9a882a6471309ceea6dae73ba1",
+        "target_digest": "3484885abef278ec04679a74e5f1ed64eb8e82dad73f7d002438e02c298fae5c"
+      },
       "source": {
         "authors": [
           "Haobo Ma",
@@ -35,7 +59,7 @@
         "revision": "fb1b64cc18ba07044e6c39f2a74eff608add71ca",
         "sha256": "881a62582dafcfb441b65011c23318b466cf6a9a882a6471309ceea6dae73ba1"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "3484885abef278ec04679a74e5f1ed64eb8e82dad73f7d002438e02c298fae5c"
     }
   }
